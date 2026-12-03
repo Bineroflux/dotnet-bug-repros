@@ -5,7 +5,7 @@ with the commands, the expected and actual output, and a link to the upstream re
 
 | Branch | Bug | Upstream |
 |---|---|---|
-| [`httplistener-start-race`](https://github.com/Bineroflux/dotnet-bug-repros/tree/httplistener-start-race) | Managed `HttpListener` (Linux/macOS): `Start()` throws `ArgumentNullException`, or the process crashes, when a client connects while it starts | not filed yet; earlier report [dotnet/runtime#28658](https://github.com/dotnet/runtime/issues/28658) (closed 2019 without a fix, locked) |
+| [`httplistener-start-race`](https://github.com/Bineroflux/dotnet-bug-repros/tree/httplistener-start-race) | Managed `HttpListener` (Linux/macOS): `Start()` throws `ArgumentNullException`, or the process crashes, when a client connects while it starts | [dotnet/runtime#138693](https://github.com/dotnet/runtime/issues/138693); earlier report [dotnet/runtime#28658](https://github.com/dotnet/runtime/issues/28658) (closed 2019 without a fix, locked) |
 
 To get one:
 

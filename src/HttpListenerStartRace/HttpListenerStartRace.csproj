@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFrameworks>net11.0;net10.0</TargetFrameworks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <!-- Stack traces show /repro/Program.cs instead of the folder the repo was cloned to. -->
+    <PathMap>$(MSBuildProjectDirectory)=/repro</PathMap>
+  </PropertyGroup>
+
+</Project>

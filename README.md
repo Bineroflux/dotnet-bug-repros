@@ -15,9 +15,9 @@ connects while `HttpListener.Start()` runs:
 Clients that connect while a server starts are common: health checks, load balancers, clients that
 retry until the server is up.
 
-Upstream report: not filed yet. An earlier report,
-[dotnet/runtime#28658](https://github.com/dotnet/runtime/issues/28658), was closed in 2019 without a
-fix and is locked.
+Upstream report: [dotnet/runtime#138693](https://github.com/dotnet/runtime/issues/138693). An earlier
+report, [dotnet/runtime#28658](https://github.com/dotnet/runtime/issues/28658), was closed in 2019
+without a fix and is locked.
 
 ## Cause
 
